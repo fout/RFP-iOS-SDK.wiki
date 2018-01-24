@@ -19,6 +19,6 @@
   * [[Simple Infeed Advertising | Programming Guide  Simple Infeed Advertising]]
   * [[Custom Infeed Advertising | Programming Guide  Custom Infeed Advertising]]
   * [[Approach to Video Advertising | Programming Guide  Approach to Video Advertising]]
-* [[Q&A|QA]]
+* [[Q&A|QA-en]]
 * [[Revision History|CHANGELOG]]
 
