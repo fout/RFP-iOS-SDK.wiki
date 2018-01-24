@@ -8,7 +8,7 @@
 - Please direct inquiries to the representative
 
 <a name="info"></a>
-##What kind of information is acquired from the terminal?
+## What kind of information is acquired from the terminal?
 
 - Acquires the following information
 
